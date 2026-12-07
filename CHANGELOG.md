@@ -6,6 +6,8 @@ intent and QR, which was also run against Cashfree's own sandbox. Nothing has ru
 
 
 ## Unreleased
+
+## 0.3.0 — 2026-12-07
 **Release hygiene**
 - `security` workflow, `rust-deps` job: `cargo deny` failed the licence check because the workspace licence (`LicenseRef-Zyvor-Production-2.0`, added by the licence change in #210) is not an SPDX id and not in `deny.toml`'s allow list. Reproduced locally with cargo-deny 0.22 (`licenses FAILED`, advisories/bans/sources ok); fixed with a per-crate `exceptions` entry for the seven workspace crates only, so no third-party crate can use it. `pnpm audit --prod --audit-level high` is clean. Not reproducible here (no Docker, no GitHub): gitleaks, CodeQL, the Trivy image scan.
 
