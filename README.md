@@ -10,6 +10,8 @@
 
 </div>
 
+**Your provider moves the money. You keep the ledger that proves where it went.**
+
 Zyvor Payments (this repository, `vayora`) routes payments through your own provider, keeps a double-entry ledger and reconciles settlements. It is for Indian businesses and developers who want to run that themselves; today you can try it as a local sandbox.
 
 > **Honest status.** Payments, ledger, reconciliation, billing, collections, disputes, payouts, GST invoicing, dual money modes (orchestrate / acquire), PhonePe and sponsor_upi adapters, settlement batches and network card tokens are built and tested against **local simulators**; the one live-sandbox exception is **Cashfree UPI intent and QR**. Orchestrate does not custody funds; acquire posts custody ledger accounts under a **licensed sponsor** (counsel + LOI required before live). Zyvor is **not itself a licensed PA**. Does not file GST returns. [STATUS.md](docs/zyvor/STATUS.md) · [ACQUIRE_MODE.md](docs/zyvor/ACQUIRE_MODE.md).
@@ -32,15 +34,63 @@ The merchant console: see `apps/zyvor-console/.env.example`, then `pnpm --filter
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **No double charges** | Idempotent writes; an uncertain provider outcome becomes `unknown` and blocks new attempts until resolved. |
-| **Explained settlements** | Each settlement lists payments, refunds, fees, adjustments and the bank match; anything unexplained becomes a case. |
-| **Double-entry ledger** | Append-only and balanced per currency; corrections are reversals. |
-| **Routing** | A capability matrix, rules and fees choose a provider, and the decision is recorded. |
-| **Your own provider** | Razorpay, Cashfree, PhonePe, `sponsor_upi`, `custom` and a simulator behind one trait. [Providers](docs/zyvor/BRING_YOUR_OWN_PROVIDER.md) |
-| **Billing and collections** | Subscriptions, GST invoices, UPI AutoPay mandates, payment links, disputes and payouts. |
-| **Tenant isolation and safety** | Row-level security, rate limits, TOTP and roles, SSRF-guarded webhooks and a tamper-evident audit chain. [Threat model](docs/zyvor/THREAT_MODEL.md) |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**No double charges**
+
+Idempotent writes; an uncertain provider outcome becomes `unknown` and blocks new attempts until resolved.
+
+</td>
+<td width="33%" valign="top">
+
+**Explained settlements**
+
+Each settlement lists payments, refunds, fees, adjustments and the bank match; anything unexplained becomes a case.
+
+</td>
+<td width="33%" valign="top">
+
+**Double-entry ledger**
+
+Append-only and balanced per currency; corrections are reversals.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Routing**
+
+A capability matrix, rules and fees choose a provider, and the decision is recorded.
+
+</td>
+<td width="33%" valign="top">
+
+**Your own provider**
+
+Razorpay, Cashfree, PhonePe, `sponsor_upi`, `custom` and a simulator behind one trait. [Providers](docs/zyvor/BRING_YOUR_OWN_PROVIDER.md)
+
+</td>
+<td width="33%" valign="top">
+
+**Billing and collections**
+
+Subscriptions, GST invoices, UPI AutoPay mandates, payment links, disputes and payouts.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Tenant isolation and safety**
+
+Row-level security, rate limits, TOTP and roles, SSRF-guarded webhooks and a tamper-evident audit chain. [Threat model](docs/zyvor/THREAT_MODEL.md)
+
+</td>
+</tr>
+</table>
 
 <a id="how-it-works"></a>
 
