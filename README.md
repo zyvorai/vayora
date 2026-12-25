@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/social/vayora-banner-dark.png">
-  <img src="docs/social/vayora-banner-light.png" width="840" alt="Zyvor Payments: orchestrate, record and reconcile payments, for Indian businesses. Sandbox status.">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="Zyvor Payments: orchestrate, record and reconcile payments, for Indian businesses. Sandbox status.">
 
 [![CI](https://github.com/zyvorai/vayora/actions/workflows/ci.yml/badge.svg)](https://github.com/zyvorai/vayora/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/zyvorai/vayora?label=release&color=0071e3)](https://github.com/zyvorai/vayora/releases)
