@@ -10,6 +10,8 @@
 
 </div>
 
+Zyvor Payments (this repository, `vayora`) routes payments through your own provider, keeps a double-entry ledger and reconciles settlements. It is for Indian businesses and developers who want to run that themselves; today you can try it as a local sandbox.
+
 > **Honest status.** Payments, ledger, reconciliation, billing, collections, disputes, payouts, GST invoicing, dual money modes (orchestrate / acquire), PhonePe and sponsor_upi adapters, settlement batches and network card tokens are built and tested against **local simulators**; the one live-sandbox exception is **Cashfree UPI intent and QR**. Orchestrate does not custody funds; acquire posts custody ledger accounts under a **licensed sponsor** (counsel + LOI required before live). Zyvor is **not itself a licensed PA**. Does not file GST returns. [STATUS.md](docs/zyvor/STATUS.md) · [ACQUIRE_MODE.md](docs/zyvor/ACQUIRE_MODE.md).
 
 <a id="try-the-sandbox-simulated-providers-no-real-money"></a>
