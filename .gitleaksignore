@@ -7,3 +7,11 @@ c73ad525d994cde0dbd4aef46cdbd5db8272a991:apps/ios/Packages/VayoraKit/Tests/Vayor
 # Test fixture, not a secret: mandates.rs connected the simulator with a made-up placeholder webhook secret in its first
 # commit; the file now uses an obviously non-secret value. The generic-api-key rule matched the `webhook_secret` shape.
 910c656f9328613cd787f5e41471a9eb4e7ac19a:crates/zyvor-api/tests/mandates.rs:generic-api-key:33
+# The four entries below are the same kind of false positive as above, re-reported under the current root commit
+# (the fingerprints above name commits that are no longer on any branch).
+# Test fixture, not a secret: a made-up `zk_test_` placeholder parsed by the iOS setup link test.
+305e1795d99d6a80ca6f92f46727db11b3bc075e:apps/ios/Packages/VayoraKit/Tests/VayoraKitTests/SetupPayloadTests.swift:generic-api-key:9
+305e1795d99d6a80ca6f92f46727db11b3bc075e:apps/ios/Packages/VayoraKit/Tests/VayoraKitTests/SetupPayloadTests.swift:generic-api-key:11
+# Not secrets: public HMAC domain-separation labels passed as the second argument of `mac()`; the key is `secret`.
+305e1795d99d6a80ca6f92f46727db11b3bc075e:crates/zyvor-api/src/ticketing.rs:generic-api-key:90
+305e1795d99d6a80ca6f92f46727db11b3bc075e:crates/zyvor-api/src/ticketing.rs:generic-api-key:141
