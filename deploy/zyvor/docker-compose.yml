@@ -49,7 +49,7 @@ services:
   # Front door: Setura (github.com/zyvorai/zyvor-setura-gateway), JSON snapshot config, TLS from ./setura/certs.
   # TODO(setura): Envoy's TLS minimum (1.2) was explicit; Setura has no per-listener knob (Go server default applies).
   gateway:
-    image: ghcr.io/zyvorai/zyvor-setura-gateway:0.7.0
+    image: ghcr.io/zyvorai/zyvor-setura-gateway:0.10.0
     command: ["gateway", "run", "--config=/etc/setura/gateway.json", "--bind=0.0.0.0"]
     volumes: ["./setura/gateway.json:/etc/setura/gateway.json:ro", "./setura/certs:/certs:ro"]
     ports: ["8443:8443"]

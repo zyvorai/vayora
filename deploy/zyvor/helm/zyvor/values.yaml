@@ -45,7 +45,7 @@ sandbox:
 edge:
   setura:
     enabled: true
-    image: ghcr.io/zyvorai/zyvor-setura-gateway:0.7.0
+    image: ghcr.io/zyvorai/zyvor-setura-gateway:0.10.0
     tlsSecretName: zyvor-tls   # kubernetes.io/tls secret with the edge certificate
 
 metrics:
