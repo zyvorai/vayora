@@ -1,4 +1,4 @@
--- Copyright 2026 Zyvor AI Labs · https://zyvor.dev
+-- Copyright 2027 Zyvor AI Labs · https://zyvor.dev
 -- SPDX-License-Identifier: LicenseRef-Zyvor-Production-1.0
 
 -- Tamper evidence for the audit trail. A seal covers a contiguous range of a tenant's audit events:

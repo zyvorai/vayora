@@ -1,4 +1,4 @@
-// Copyright 2026 Zyvor AI Labs · https://zyvor.dev
+// Copyright 2027 Zyvor AI Labs · https://zyvor.dev
 // SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
 //! The generic HTTP provider against a local stub gateway (SIMULATED: never a live gateway).

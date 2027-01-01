@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Copyright 2026 Zyvor AI Labs · https://zyvor.dev
+# Copyright 2027 Zyvor AI Labs · https://zyvor.dev
 # SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
 # Starts a private Postgres database, the Zyvor API and the SIMULATED provider mock on ports of its own, and tears down

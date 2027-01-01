@@ -1,4 +1,4 @@
--- Copyright 2026 Zyvor AI Labs · https://zyvor.dev
+-- Copyright 2027 Zyvor AI Labs · https://zyvor.dev
 -- SPDX-License-Identifier: LicenseRef-Zyvor-Production-1.0
 
 -- Days nobody (or one reviewer) is working, on top of the weekly shifts: leave for one reviewer, or a desk holiday

@@ -1,4 +1,4 @@
--- Copyright 2026 Zyvor AI Labs · https://zyvor.dev
+-- Copyright 2027 Zyvor AI Labs · https://zyvor.dev
 -- SPDX-License-Identifier: LicenseRef-Zyvor-Production-1.0
 
 -- The name payers see on an email sent for a business ("Acme Stores via Zyvor"). The address stays Zyvor's own,

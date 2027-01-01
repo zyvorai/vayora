@@ -1,4 +1,4 @@
--- Copyright 2026 Zyvor AI Labs · https://zyvor.dev
+-- Copyright 2027 Zyvor AI Labs · https://zyvor.dev
 -- SPDX-License-Identifier: LicenseRef-Zyvor-Production-1.0
 
 -- India GST: seller and buyer GSTINs, tax invoices with HSN/SAC lines split into CGST/SGST/IGST,

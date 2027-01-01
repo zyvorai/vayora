@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Copyright 2026 Zyvor AI Labs · https://zyvor.dev
+// Copyright 2027 Zyvor AI Labs · https://zyvor.dev
 // SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
 // Merges the per-scenario JSON files in <dir> into results.json and writes results.md (tables).  Usage: node report.mjs <dir>

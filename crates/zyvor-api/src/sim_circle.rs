@@ -1,4 +1,4 @@
-// Copyright 2026 Zyvor AI Labs · https://zyvor.dev
+// Copyright 2027 Zyvor AI Labs · https://zyvor.dev
 // SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
 //! A simulated "circle" for the iPhone payer app, like `sim_mandate.rs` is for AutoPay: a primary payer lets a delegate pay from their

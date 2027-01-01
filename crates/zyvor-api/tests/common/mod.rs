@@ -1,5 +1,5 @@
 #![allow(dead_code)]
-// Copyright 2026 Zyvor AI Labs · https://zyvor.dev
+// Copyright 2027 Zyvor AI Labs · https://zyvor.dev
 // SPDX-License-Identifier: LicenseRef-Zyvor-Production-2.0
 
 //! Shared harness. The app talks to Postgres as a NON-superuser role so row-level security is
