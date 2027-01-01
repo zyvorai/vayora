@@ -1,7 +1,8 @@
 # Running Zyvor in a FluxVM lab VM (Apple silicon Mac)
 
 A second, independent place to run the stack and the tests: a Debian VM made with
-[FluxVM](https://github.com/zyvorai/zyvor-fluxvm) (`brew install zyvorai/tap/fluxvm`). It has a different
+[FluxVM](https://github.com/zyvorai/zyvor-fluxvm) (no longer on Homebrew: follow its
+[quickstart on a Mac](https://github.com/zyvorai/zyvor-fluxvm#quickstart-on-a-mac)). It has a different
 Postgres version (17) and a UTC clock, which is how it found the Indian-business-date bugs fixed in release 3.
 
 What was run by hand and worked (nothing here is automated or run in CI):
