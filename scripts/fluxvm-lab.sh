@@ -17,7 +17,7 @@ cd "$(dirname "$0")/.."
 REPO="$PWD"
 VM="${VM:-zyvor-sandbox}"
 OUT="${OUT:-$HOME/.zyvor-lab/$VM}"; mkdir -p "$OUT"; chmod 700 "$OUT"
-command -v fluxctl >/dev/null || { echo "fluxctl not found: brew install zyvorai/tap/fluxvm" >&2; exit 1; }
+command -v fluxctl >/dev/null || { echo "fluxctl not found: see https://github.com/zyvorai/zyvor-fluxvm#quickstart-on-a-mac" >&2; exit 1; }
 
 # Plain ssh/scp to the VM's address: `fluxctl ssh` hangs on large commands and never sees EOF on stdin.
 SSHO=(-o BatchMode=yes -o ConnectTimeout=10 -o ServerAliveInterval=15 -o StrictHostKeyChecking=no -o LogLevel=ERROR)
