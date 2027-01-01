@@ -1,4 +1,4 @@
--- Copyright 2026 Zyvor AI Labs · https://zyvor.dev
+-- Copyright 2027 Zyvor AI Labs · https://zyvor.dev
 -- SPDX-License-Identifier: LicenseRef-Zyvor-Production-1.0
 
 -- The trial end a "trial will end" event was last sent for, so one is sent per trial end date (a trial moved to a
